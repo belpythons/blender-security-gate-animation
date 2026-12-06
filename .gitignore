@@ -1,0 +1,37 @@
+# Blender portable setup - not part of project source
+.blender_setup/
+
+# Archive bundle
+_archive/
+
+# MCP configuration
+.mcp.json
+
+# Claude settings
+.claude/
+
+# Root-level presentation and misc files (not part of animation project)
+"PPT Project Animation - VA.pdf"
+
+# Launch script for Blender
+launch_blender_3.6.23.bat
+
+# Duplicate/old audio at root level
+Under_the_Open_Canopy.mp3
+
+
+
+# MCP workflow constraints (covered in project docs)
+skill_batasan_alur_kerja_mcp.md
+
+# Setup documentation (covered in project docs)
+setup_cahaya_tekstur_material_ambient.md
+
+# Breakdown per frame (covered in project docs)
+breakdown_per_frame_kamera_audio.md
+
+# Modeling rigging description (covered in project docs)
+deskripsi_modeling_rigging.md
+
+# Target overview (covered in project docs)
+target_gambaran_umum_proyek.md
